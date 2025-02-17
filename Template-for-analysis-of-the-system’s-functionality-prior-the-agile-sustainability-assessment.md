@@ -17,13 +17,13 @@ For each of the following areas, describe the system's functionality _and_ analy
 
   o Sustainability Analysis:
 
-    **1. Individual:** How does it protect user data privacy and security?
+      **1. Individual:** How does it protect user data privacy and security?
 
-    **2. Social:** Does it foster trust and equitable access to information?
+      **2. Social:** Does it foster trust and equitable access to information?
 
-    **3. Environmental:** Does it optimize resource usage (storage, energy)?
+      **3. Environmental:** Does it optimize resource usage (storage, energy)?
 
-    **4. Technical:** Is it scalable, maintainable, and adaptable long-term?
+      **4. Technical:** Is it scalable, maintainable, and adaptable long-term?
 
 * Credentials and Authentication:
   o Functionality Description: (Credential types, password management, access control, etc.)
