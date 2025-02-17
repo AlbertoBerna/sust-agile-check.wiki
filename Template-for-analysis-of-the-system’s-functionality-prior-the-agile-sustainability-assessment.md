@@ -38,8 +38,8 @@
 
 ## **Example of how to complete a section (Data Storage):**
 * **Medical Data Storage**
-> > 1. Data Types Stored: Demographics, appointment history, blood test results.
-> > 2. Storage Location: AWS cloud servers (EU-West-1 region).
-> > 3. Encryption Methods: At-rest encryption with AES-256. In-transit encryption with TLS 1.3.
-> > 4. Retention and Deletion Policies: Data is kept for 10 years and then securely deleted via a cryptographic erasure process.
-> > 5. Analysis: The application partially supports sustainability goals. The encryption and policies are positive, but it is recommended to investigate compliance with specific medical data protection regulations (e.g., GDPR, HIPAA, etc.).
+    1. Data Types Stored: Demographics, appointment history, blood test results.
+    2. Storage Location: AWS cloud servers (EU-West-1 region).
+    3. Encryption Methods: At-rest encryption with AES-256. In-transit encryption with TLS 1.3.
+    4. Retention and Deletion Policies: Data is kept for 10 years and then securely deleted via a cryptographic erasure process.
+    5. Analysis: The application partially supports sustainability goals. The encryption and policies are positive, but it is recommended to investigate compliance with specific medical data protection regulations (e.g., GDPR, HIPAA, etc.).
