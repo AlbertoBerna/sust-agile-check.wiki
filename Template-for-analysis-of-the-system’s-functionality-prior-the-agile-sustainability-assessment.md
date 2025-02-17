@@ -37,7 +37,7 @@
 * Based on this preliminary evaluation, identify the key areas that should be covered by the sustainability checklist. List the preliminary questions that could be included in the checklist.
 
 ## **Example of how to complete a section (Data Storage):**
-* **Medical Data Storage**
+* **Medical Data Storage:**
     1. Data Types Stored: Demographics, appointment history, blood test results.
     2. Storage Location: AWS cloud servers (EU-West-1 region).
     3. Encryption Methods: At-rest encryption with AES-256. In-transit encryption with TLS 1.3.
